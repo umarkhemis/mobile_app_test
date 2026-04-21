@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">SymCheck</string>
+    <string name="patient_name_label">Patient Name</string>
+    <string name="age_label">Age</string>
+    <string name="symptoms_label">Select Symptoms</string>
+    <string name="severity_label">Severity Level</string>
+    <string name="submit_button">Submit Assessment</string>
+    <string name="footer_text">© 2026 SymCheck - Health First</string>
+    <string name="logo_description">SymCheck Logo</string>
+    <string name="symptom_assessment_title">Symptom Assessment</string>
+    <string name="symptom_assessment_desc">Fill in the details below for a quick check.</string>
+    <string name="result_summary_placeholder">Result summary will be displayed here.</string>
+</resources>

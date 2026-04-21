@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">XulReg</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_profile">Profile</string>
+    <string name="nav_settings">Settings</string>
+    <string name="footer_text">© 2026 XulReg. All rights reserved.</string>
+
+    <string name="header_registration">Student Registration</string>
+    <string name="hint_full_name">Full Name</string>
+    <string name="hint_age">Age</string>
+    <string name="hint_class_level">Class Level</string>
+    <string name="hint_contact">Contact Number</string>
+    <string name="btn_register">Register Student</string>
+    <string name="content_desc_logo">App Logo</string>
+    <string name="content_desc_notifications">Notifications</string>
+</resources>

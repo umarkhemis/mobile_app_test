@@ -1,0 +1,43 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Outer circle (light blue border) -->
+    <path
+        android:fillColor="#B3E5FC"
+        android:pathData="M54,4C26.4,4 4,26.4 4,54s22.4,50 50,50s50,-22.4 50,-50S81.6,4 54,4z" />
+
+    <!-- Main blue circle -->
+    <path
+        android:fillColor="#0288D1"
+        android:pathData="M54,8C28.6,8 8,28.6 8,54s20.6,46 46,46s46,-20.6 46,-46S79.4,8 54,8z" />
+
+    <!-- Graduation Cap -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,18l-30,12l30,12l30,-12z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M34,33v10c0,4 9,7 20,7s20,-3 20,-7v-10" />
+    <!-- Tassel -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M28,30v12c0,1 1,2 2,2s2,-1 2,-2v-12z" />
+
+    <!-- SR Text -->
+    <!-- Actual S Path -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M32,54h14v6h-10v4h10v12h-14v-6h10v-2h-10z" />
+    <!-- Actual R Path -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M52,54h12c2.2,0 4,1.8 4,4v6c0,2.2 -1.8,4 -4,4h-8v8h-4z M56,58v6h8v-6z M64,68l4,8h-4.5l-3.5,-8z" />
+
+    <!-- Bottom Curved Line -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M20,84c10,-6 58,-6 68,0c-10,-2 -58,-2 -68,0z" />
+</vector>
